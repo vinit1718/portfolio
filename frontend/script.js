@@ -7,7 +7,8 @@ document.getElementById("contactForm").addEventListener("submit", async (e) => {
     message: message.value
   };
 
-  await fetch("https://YOUR_BACKEND_URL/contact", {
+ fetch("https://portfolio-9m35.onrender.com/contact", {
+
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(data)
@@ -15,3 +16,4 @@ document.getElementById("contactForm").addEventListener("submit", async (e) => {
 
   alert("Message Sent Successfully!");
 });
+
